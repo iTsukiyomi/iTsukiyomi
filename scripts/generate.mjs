@@ -188,8 +188,6 @@ fs.writeFileSync(`${OUT}/activity.svg`, activity(d));
 const links = Object.entries(cfg.links).map(([n, u]) => `[${n}](${u})`).join(" · ");
 fs.writeFileSync("README.md", `<img src="assets/banner.svg" alt="${cfg.displayName} room" width="100%"/>
 
-${d.weather ? `The window shows the weather in ${cfg.weather.label} right now. ` : ""}The monitor scrolls my latest public commits; the shelf holds a book for each language I write.
-
 ${links}
 
 <img src="assets/about.svg" alt="about" width="100%"/>
